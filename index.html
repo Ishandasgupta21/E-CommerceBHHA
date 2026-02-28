@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XYZ Store - E-Commerce Website</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+}
+header {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+nav {
+    background: #3c6382;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+.container {
+    padding: 30px;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.price {
+    color: green;
+    font-size: 18px;
+    margin: 10px 0;
+}
+button {
+    background: #0a3d62;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #1e5f89;
+}
+.cart {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: orange;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>XYZ Online Store</h1>
+<p>Your Trusted E-Commerce Partner</p>
+</header>
+
+<div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+<h2 id="products">Featured Products</h2>
+
+<div class="products">
+<div class="card">
+<img src="https://www.google.com/search?sca_esv=3587ac9b8d8afde8&rlz=1C1SLLM_enIN1125IN1125&sxsrf=ANbL-n6LWdiso0rLGp_HnnfMycEIFoz7mQ:1771775382730&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3p-ML-906rRL_m6h4jR-tdCeKIwp94h-QiJ4lJfObsqU79yRFgWBtc5FGpXu1cRl7WMsuLbm9eXF2miyzQA_QJ-KLUyb79IO5IlA-PPacG7YkvHaSyBe-dy6hthtWjStMQiZ2RD9OtPsgS3IsqZY70yeSJQNP8JwOLf8cwuCDIzkjkYbxQ&q=google+image+cricket+bat&sa=X&ved=2ahUKEwjqybzSue2SAxWbzTgGHZIwAAgQtKgLegQIFxAB&biw=1366&bih=641&dpr=1#sv=CAMSVhoyKhBlLVY3aUVOMEVCRHVHZGJNMg5WN2lFTjBFQkR1R2RiTToOa3NpSmtpaGo1UnZYSU0gBCocCgZtb3NhaWMSEGUtVjdpRU4wRUJEdUdkYk0YADABGAcgjPKxvAQwAkoIEAIYAiACKAI"
+<h3>Product 1</h3>
+<p class="price">₹5499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200">
+<h3>Product 2</h3>
+<p class="price">₹799</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200">
+<h3>Product 3</h3>
+<p class="price">₹999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+
+<h2 id="contact">Contact Us</h2>
+<p><b>Name:</b> XYZ</p>
+<p><b>Address:</b> Address Line 1, Address Line 2</p>
+<p><b>Email:</b> xyz@email.com</p>
+
+</div>
+
+<footer>
+© 2026 XYZ Online Store | E-Commerce CA-2 Project
+</footer>
+
+<script>
+let count = 0;
+function addToCart(){
+    count++;
+    document.getElementById("cart-count").innerText = count;
+}
+</script>
+
+</body>
+</html>
